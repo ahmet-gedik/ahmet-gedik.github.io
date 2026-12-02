@@ -847,3 +847,14 @@ kbd {
   .nav-toggle { width: 38px; height: 34px; }
   .header-inner { padding: 9px 16px; gap: 10px; }
 }
+
+/* butonlar koyu temada okunur kalsın (a rengi ezmesin) */
+[data-theme="dark"] a.btn-primary,
+[data-theme="dark"] a.btn-primary:hover { color: #06292c; }
+[data-theme="dark"] a.btn-ghost { color: #e8f1f6; }
+[data-theme="dark"] a.btn-ghost:hover { color: #ffffff; }
+[data-theme="dark"] a.btn-dark { background: #1d3a52; color: #ffffff; }
+[data-theme="dark"] a.btn-dark:hover { background: #2a5570; color: #ffffff; }
+[data-theme="dark"] a.btn-outline { background: transparent; color: #cfe0ec; }
+[data-theme="dark"] .footer-grid a { color: #c2d4e0; }
+[data-theme="dark"] .footer-grid a:hover { color: var(--teal); }
