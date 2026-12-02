@@ -551,3 +551,119 @@ strong { color: var(--ink); }
   .page-head { padding: 46px 0 42px; }
   .actions .btn { width: 100%; text-align: center; }
 }
+
+/* ---------- galeri (filtre + lightbox) ---------- */
+.chips { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 28px; }
+.chip {
+  font-family: 'Inter', sans-serif;
+  font-size: .88rem;
+  font-weight: 500;
+  color: #33505f;
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  padding: 9px 16px;
+  cursor: pointer;
+  transition: background .18s ease, color .18s ease, border-color .18s ease;
+}
+.chip span { color: #7b93a2; font-size: .78rem; margin-left: 4px; }
+.chip:hover { border-color: var(--teal); color: var(--teal); }
+.chip.is-active { background: #0d2438; border-color: #0d2438; color: #fff; }
+.chip.is-active span { color: #9fc7d4; }
+.chip:focus-visible { outline: 2px solid var(--teal); outline-offset: 2px; }
+
+.gallery-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+.g-item { margin: 0; display: flex; flex-direction: column; }
+.g-item[hidden] { display: none; }
+.g-link {
+  display: block;
+  overflow: hidden;
+  border-radius: 14px;
+  border: 1px solid var(--line);
+  background: #eef4f7;
+  cursor: zoom-in;
+}
+.g-item img {
+  display: block;
+  width: 100%;
+  height: 250px;
+  object-fit: cover;
+  object-position: center 32%;
+  transition: transform .5s ease;
+}
+.g-tall img { height: 330px; }
+.g-link:hover img { transform: scale(1.04); }
+.g-link:focus-visible { outline: 2px solid var(--teal); outline-offset: 3px; }
+.g-item figcaption { padding: 11px 2px 0; font-size: .84rem; color: #5d7484; display: flex; flex-direction: column; gap: 2px; }
+.g-item figcaption strong { font-family: 'Manrope', sans-serif; font-size: .95rem; color: #0d2438; }
+
+.lightbox {
+  position: fixed;
+  inset: 0;
+  z-index: 100;
+  display: none;
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
+  padding: 28px;
+  background: rgba(6, 17, 27, .95);
+}
+.lightbox.is-open { display: flex; }
+.lb-figure { margin: 0; max-width: min(1100px, 88vw); text-align: center; }
+.lb-figure img { max-width: 100%; max-height: 80vh; border-radius: 12px; display: block; margin: 0 auto; }
+.lb-figure figcaption { color: #cfe2ea; font-size: .9rem; margin-top: 14px; }
+.lb-nav, .lb-close {
+  background: rgba(255, 255, 255, .1);
+  color: #eaf6fb;
+  border: 1px solid rgba(255, 255, 255, .22);
+  border-radius: 50%;
+  width: 46px;
+  height: 46px;
+  font-size: 1.5rem;
+  line-height: 1;
+  cursor: pointer;
+  flex: none;
+}
+.lb-nav:hover, .lb-close:hover { background: rgba(255, 255, 255, .2); }
+.lb-close { position: absolute; top: 18px; right: 20px; font-size: 1.7rem; }
+@media (max-width: 980px) {
+  .gallery-grid { grid-template-columns: repeat(2, 1fr); }
+  .g-item img, .g-tall img { height: 230px; }
+  .lb-prev, .lb-next { display: none; }
+}
+@media (max-width: 600px) {
+  .gallery-grid { grid-template-columns: 1fr; }
+  .g-item img, .g-tall img { height: 240px; }
+  .chip { padding: 8px 13px; font-size: .84rem; }
+}
+
+/* ---------- blog ve öğretmen sayfası ---------- */
+.two-col--wide { grid-template-columns: minmax(0, 1fr) 300px; }
+.post { padding: 28px 0; border-top: 1px solid var(--line); }
+.post:first-of-type { border-top: 0; padding-top: 0; }
+.post h2 { margin-top: .25em; }
+.post .meta { font-size: .82rem; color: var(--muted); margin-bottom: 0; }
+.tag-inline { color: var(--teal); font-weight: 500; }
+.toc { list-style: none; margin: 8px 0 0; padding: 0; }
+.toc li { margin: 6px 0; font-size: .9rem; }
+.mini-table { width: 100%; border-collapse: collapse; margin: 14px 0; font-size: .88rem; }
+.mini-table th, .mini-table td {
+  text-align: left;
+  padding: 8px 10px;
+  border-bottom: 1px solid var(--line);
+  vertical-align: top;
+}
+.mini-table th { background: #f2f8fa; font-family: 'Manrope', sans-serif; font-size: .82rem; color: #0d2438; }
+.small { font-size: .86rem; color: #5d7484; }
+.tight { padding-left: 18px; }
+.tight li { margin: 6px 0; font-size: .92rem; }
+.mt-0 { margin-top: 0; }
+
+@media (min-width: 981px) {
+  .nav { gap: 0; }
+  .nav a { padding: 9px 10px; font-size: .88rem; }
+  .nav a.nav-cta { margin-left: 6px; padding: 9px 14px; }
+}
+@media (max-width: 980px) {
+  .two-col--wide { grid-template-columns: 1fr; }
+}
