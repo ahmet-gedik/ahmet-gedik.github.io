@@ -667,3 +667,14 @@ strong { color: var(--ink); }
 @media (max-width: 980px) {
   .two-col--wide { grid-template-columns: 1fr; }
 }
+
+/* ---------- kart görseli ---------- */
+.card-img {
+  display: block;
+  width: 100%;
+  height: 170px;
+  object-fit: cover;
+  border-radius: 10px;
+  margin-bottom: 14px;
+  background: #eef4f7;
+}
