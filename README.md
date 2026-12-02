@@ -26,24 +26,37 @@ Sonra tarayıcıda: <http://127.0.0.1:8123>
 
 ## GitHub Pages'te yayınlama
 
-1. GitHub'da yeni bir depo aç (ör. `ahmetgedik67.github.io` — kullanıcı sitesi olacaksa).
-2. Bu klasörün içeriğini depoya gönder:
-   ```bash
-   cd site
-   git init
-   git add .
-   git commit -m "Kişisel site"
-   git branch -M main
-   git remote add origin https://github.com/KULLANICI_ADI/DEPO_ADI.git
-   git push -u origin main
-   ```
-3. Depo → **Settings → Pages** → *Source*: `Deploy from a branch` → Branch: `main`, klasör: `/ (root)` → **Save**.
-4. Birkaç dakika içinde site yayında olur:
-   - `KULLANICI_ADI.github.io/DEPO_ADI/` (proje sitesi), veya
-   - `KULLANICI_ADI.github.io/` (depo adı `KULLANICI_ADI.github.io` ise)
+Site **kullanıcı sitesi** olarak, kök adreste yayınlanır:
 
-> Not: Alt sayfalar birbirine **göreli** bağlantılarla (`hakkimda.html`) bağlıdır, bu yüzden hem
-> kullanıcı sitesinde hem proje sitesinde (`/depo/` altında) sorunsuz çalışır.
+> **https://ahmet-gedik.github.io/**
+
+Bunun için depo adı tam olarak `ahmet-gedik.github.io` olmak zorundadır (GitHub'ın kuralı budur;
+başka bir ad verilirse adres `https://ahmet-gedik.github.io/DEPO_ADI/` şeklinde alt yola düşer).
+
+Depo: `https://github.com/ahmet-gedik/ahmet-gedik.github.io` — **public**.
+
+### Ayarlar
+
+| Ayar | Değer |
+|---|---|
+| Kaynak | `Deploy from a branch` |
+| Dal | `main` |
+| Klasör | `/ (root)` |
+
+İlk yayından sonra güncelleme yalnızca `git push` ile yapılır; Pages her push'ta kendini yeniler.
+
+### Elle kurmak gerekirse
+
+```bash
+cd site
+git remote add origin https://github.com/ahmet-gedik/ahmet-gedik.github.io.git
+git push -u origin main
+```
+
+Sonra depo → **Settings → Pages** → Branch: `main`, klasör: `/ (root)` → **Save**.
+
+> Not: Sayfalar birbirine **göreli** bağlantılarla (`hakkimda.html`) bağlıdır; kök adreste de
+> alt yolda da sorunsuz çalışır.
 
 ## Güncelleme
 
