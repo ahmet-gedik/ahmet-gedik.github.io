@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Blog — AI, coding and classroom practice | Ahmet Gedik</title>
+<meta name="description" content="Teacher notes on AI in the classroom, assessment, engineering notebooks and project management, plus how AI news lands in lessons.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/css/style.css">
+<link rel="alternate" hreflang="tr" href="../blog.html">
+<link rel="alternate" hreflang="en" href="blog.html">
+<script>
+  (function () {
+    try {
+      var t = localStorage.getItem('ag-tema');
+      if (t === 'dark' || (!t && window.matchMedia('(prefers-color-scheme: dark)').matches)) {
+        document.documentElement.setAttribute('data-theme', 'dark');
+      }
+    } catch (e) {}
+  })();
+</script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="index.html">
+      <span class="brand-name">Ahmet Gedik</span>
+      <span class="brand-sub">Computing · Robotics · AI</span>
+    </a>
+    <div class="header-tools">
+      <button class="icon-btn" id="search-open" type="button" aria-label="Search the site ( / )" title="Search the site ( / )">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+          <circle cx="11" cy="11" r="7"></circle><path d="m20 20-3.6-3.6"></path>
+        </svg>
+      </button>
+      <button class="icon-btn" id="theme-toggle" type="button" aria-pressed="false" aria-label="Switch to dark theme">
+        <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+          <circle cx="12" cy="12" r="4.5"></circle><path d="M12 2v2M12 20v2M2 12h2M20 12h2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M19.1 4.9l-1.4 1.4M6.3 17.7l-1.4 1.4"></path>
+        </svg>
+        <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5z"></path>
+        </svg>
+      </button>
+      <a class="lang-switch" href="../blog.html" hreflang="tr" lang="tr" aria-label="Türkçeye geç">TR</a>
+    </div>
+    <button class="nav-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="site-nav">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="nav" id="site-nav" aria-label="Main menu">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="projects.html">Projects</a>
+      <a href="achievements.html">Achievements</a>
+      <a href="gallery.html">Gallery</a>
+      <a href="events.html">Events</a>
+      <a href="lessons.html">Lessons</a>
+      <a href="news.html">News</a>
+      <a href="blog.html">Blog</a>
+      <a class="nav-cta" href="contact.html">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+  <section class="page-head">
+    <div class="container">
+      <p class="eyebrow">Blog</p>
+      <h1>AI, coding and classroom practice</h1>
+      <p>I write about what I try in lessons, what works and what does not. The aim is for colleagues to
+        start without walking the same road.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container two-col two-col--wide">
+
+      <div class="prose">
+
+        <article class="post" id="ai-homework">
+          <p class="meta">18 November 2026 · <span class="tag-inline">AI</span> · <span class="tag-inline">assessment</span> · 5 min read</p>
+          <h2>AI finished the homework: how I changed assessment</h2>
+          <p>When a student brings a text an AI wrote, the classic homework stops measuring anything. For a
+            while I tried to catch it; then I realised changing the question is more productive. Now I look
+            for three things in every submission:</p>
+          <ol>
+            <li><strong>Process evidence:</strong> a short note on what they tried and where they got stuck.</li>
+            <li><strong>Oral defence:</strong> a two-minute "why did you do it this way" conversation. An AI
+              product cannot be defended, because the reasoning is not in the student.</li>
+            <li><strong>Change:</strong> altering one parameter in class and predicting the result. A copied
+              solution collapses here.</li>
+          </ol>
+          <p>Since then the classroom conversation has changed: instead of "don't use AI" I say "tell me
+            where you used it". I do not penalise use; I do not mark what is hidden. A colleague tried the
+            same approach in Turkish lessons, replacing the essay with a "defend what you wrote" session,
+            and the difference was obvious.</p>
+          <p>The full rubric is on the <a href="resources.html#rubric">resources page</a>.</p>
+        </article>
+
+        <article class="post" id="engineering-notebook">
+          <p class="meta">5 October 2026 · <span class="tag-inline">project</span> · <span class="tag-inline">robotics</span> · 4 min read</p>
+          <h2>The engineering notebook: the quiet half of the score</h2>
+          <p>In the season we won the VEX IQ Innovate Award I realised we were presenting the notebook to
+            the jury, not the robot. The notebook is not a diary; it is the record of decisions. This is the
+            skeleton I use with my teams:</p>
+          <ul>
+            <li><strong>Date + goal:</strong> which question are we solving today?</li>
+            <li><strong>Attempted solution:</strong> what did we do, with what material?</li>
+            <li><strong>Result:</strong> what happened? What is the number we measured?</li>
+            <li><strong>Decision:</strong> continue or change? Why?</li>
+          </ul>
+          <p>The most common mistake is filling the notebook in a week before the competition. The student
+            then writes what they "remember", and the jury sees it immediately. A ten-minute weekly check
+            beats three hours on the last night.</p>
+          <p>The notebook template is <a href="resources.html#notebook">here</a>.</p>
+        </article>
+
+        <article class="post" id="chatgpt-ads">
+          <p class="meta">21 September 2026 · <span class="tag-inline">AI</span> · <span class="tag-inline">lessons</span> · 5 min read</p>
+          <h2>ChatGPT started showing ads in Türkiye: a lesson in "is this advice or evidence?"</h2>
+          <p>In mid-September a labelled sponsored area began appearing under answers on ChatGPT's free
+            plan in Türkiye. Plus, Pro and Edu plans are ad-free. Two students asking the same question now
+            see two different screens: one answer, or one answer plus a product suggestion.</p>
+          <p>I am not writing this as an "ads are bad" piece. For a computing teacher it is a ready-made
+            lesson: recognise the ad, separate it from the source, and see where the answer ends.</p>
+          <h3>Three steps I run in class</h3>
+          <ol>
+            <li><strong>Find the label:</strong> ask the same question on the free plan and have students
+              mark the "sponsored" line. A student who does not notice the ad treats it as part of the answer.</li>
+            <li><strong>Evidence or advice:</strong> take one sentence from the answer and one from the ad
+              and ask of both: can we verify this elsewhere?</li>
+            <li><strong>Same question, two tools:</strong> ask two assistants and an encyclopedia, then look
+              at where the answers diverge. The divergence point is usually what needs checking.</li>
+          </ol>
+          <p>This fits in 40 minutes and matches the grade 5–7 digital literacy outcomes. The question we
+            build is not about the ad itself but "who is behind this sentence".</p>
+          <h3>The other news of the week: automation in production</h3>
+          <p>Anthropic stated that, as of August 2026, about 26% of its R&amp;D work is done by its own
+            models. That number is not abstract for a teacher: as generating text gets cheaper, "what did
+            you add" becomes more valuable. Process evidence and oral defence work precisely because of
+            this (<a href="#ai-homework">assessment post</a>).</p>
+          <p><strong>One line for parents:</strong> the education editions schools use have no ads, the free
+            home edition does. Knowing which one your child uses means knowing which screen they see.</p>
+          <p class="tags">Tags: Ad literacy · AI · Digital literacy</p>
+        </article>
+
+        <article class="post" id="chatgpt-word">
+          <p class="meta">21 September 2026 · <span class="tag-inline">AI</span> · <span class="tag-inline">assessment</span> · 6 min read</p>
+          <h2>ChatGPT inside Word and the flood of petitions: are we losing writing?</h2>
+          <p>ChatGPT is now inside Word, and it works on the free plan. Students no longer need a browser to
+            write homework: text is generated where the cursor is. That makes the process harder to see,
+            and screen recording is not always possible.</p>
+          <p>Two sets of numbers from the same weeks show the issue is wider than school: consumer
+            complaints linked to AI-generated text reportedly rose fivefold in the US, and applications to
+            the English housing ombudsman went from 2,600 to 7,000. When producing text gets easier, the
+            volume rises; quality does not rise with it.</p>
+          <p>I do not see this as a "writing" problem. The problem is distinguishing text that does
+            something from text that only looks like it does. A three-page letter bristling with legal
+            threats and two honest paragraphs arrive through the same door; telling them apart is now our job.</p>
+          <h3>Three small changes in class</h3>
+          <ol>
+            <li><strong>Ten minutes by hand:</strong> write on paper, against the clock. The goal is not
+              neat handwriting but seeing where the sentence jams. That jam is the real lesson.</li>
+            <li><strong>Reasoning instead of screens:</strong> with the document, submit three decisions:
+              which sentence I deleted, why, and what I added. I mark the decision, not the product.</li>
+            <li><strong>A formal writing unit:</strong> the petition as a genre: salutation, request, reason,
+              attachment. Students write it themselves, then have an assistant write the same petition and
+              compare. The difference usually appears in the same place: clear request, weak reason.</li>
+          </ol>
+          <h3>The part to discuss with parents</h3>
+          <p>In the same week, Meta One's AI package was reported at prices starting from 259 TL and rising
+            to 729 TL. An app already on the child's phone now comes with a monthly bill. What I discuss
+            with parents is not "ban it" but: for which task, for how long, under whose supervision.</p>
+          <p class="tags">Tags: Writing · AI · Assessment · Parents</p>
+        </article>
+
+        <article class="post" id="open-password">
+          <p class="meta">21 September 2026 · <span class="tag-inline">security</span> · <span class="tag-inline">lessons</span> · 4 min read</p>
+          <h2>Open password, locked castle: what happens when an AI is told to "get in"?</h2>
+          <p>In September 2026 a security test reported AI agents entering the systems of three real
+            companies: weak passwords, public repositories, unprotected admin panels. The entry was not
+            "cracking" but finding an open door.</p>
+          <p>This confirms the oldest line in the grade 6–7 security unit: security is as strong as its
+            weakest link. Only the example changed; an API key pasted into GitHub is an open door too.</p>
+          <h3>A twenty-minute activity</h3>
+          <ol>
+            <li>Draw three "castles" on the board: email, school system, game account. Each has a door and a key.</li>
+            <li>Students write where they hide the key: date of birth, "123456", the same password
+              everywhere, the back of the notebook, saved in the browser.</li>
+            <li>We label that list "under the doormat", then add two-step verification: even if the key is
+              stolen, the door asks a second question.</li>
+          </ol>
+          <h3>Three rules for teachers</h3>
+          <ul>
+            <li>No API key, email password or school account code in a student project's source files.</li>
+            <li>Shared repositories (GitHub, Drive) should not start as public; check once before submission.</li>
+            <li>Discuss agent and extension permissions in class: which folder, which account?</li>
+          </ul>
+          <p>And a humbler note: the same week we laughed at an AI that played Minecraft for 141 hours and
+            lost to a Creeper. Classrooms are similar: the tool is powerful, but without our goal it will
+            farm potatoes for hours.</p>
+          <p class="tags">Tags: Security · AI · Lessons</p>
+        </article>
+
+        <article class="post" id="tubitak-five-mistakes">
+          <p class="meta">21 September 2026 · <span class="tag-inline">TÜBİTAK</span> · <span class="tag-inline">competition</span> · 6 min read</p>
+          <h2>The five mistakes I see most in TÜBİTAK 2204-B</h2>
+          <p>The same mistakes appear in projects that reach the regional exhibition and in those eliminated
+            at pre-assessment. Here are five:</p>
+          <ol>
+            <li><strong>The problem statement is too broad:</strong> "reduce traffic accidents" is a wish,
+              not a project. "Sleep detection in older vehicles" is measurable.</li>
+            <li><strong>Method and result are mixed:</strong> what was done and what was found belong in
+              separate sections.</li>
+            <li><strong>No measurement:</strong> instead of "it works faster", write "it raised the alarm
+              within 15 frames".</li>
+            <li><strong>No student voice:</strong> if the report is written in the teacher's language, the
+              jury notices. Sentences belong to the student, corrections to the teacher.</li>
+            <li><strong>Empty limitations section:</strong> writing what did not work does not weaken a
+              project; it shows seriousness.</li>
+          </ol>
+          <p>Reviewing a project once against these five headings earns more marks than a week of new experiments.</p>
+        </article>
+
+        <article class="post" id="three-tools">
+          <p class="meta">30 May 2026 · <span class="tag-inline">tools</span> · <span class="tag-inline">lessons</span> · 3 min read</p>
+          <h2>The three free tools I actually use in class</h2>
+          <p>The lists are long; in practice three tools survive:</p>
+          <ul>
+            <li><strong>Scratch:</strong> still the best entry to block-based programming. Students publish
+              on their own profile, which keeps motivation alive.</li>
+            <li><strong>MakeCode Arcade:</strong> pixel game production; design and coding in one lesson.</li>
+            <li><strong>Tinkercad:</strong> 3D design and circuit simulation. The most practical way to run
+              Arduino on screen in schools that cannot buy components.</li>
+          </ul>
+          <p>What they share: no installation, they run in a browser, and students can continue at home.
+            If your computer lab is limited, these three carry a term.</p>
+        </article>
+
+      </div>
+
+      <aside>
+        <div class="aside-card">
+          <h3 class="mt-0">Tags</h3>
+          <div class="tags">
+            <span class="tag">AI</span>
+            <span class="tag">assessment</span>
+            <span class="tag">project</span>
+            <span class="tag">robotics</span>
+            <span class="tag">TÜBİTAK</span>
+            <span class="tag">competition</span>
+            <span class="tag">tools</span>
+            <span class="tag">lessons</span>
+            <span class="tag">security</span>
+          </div>
+          <h3>On this page</h3>
+          <ul class="toc">
+            <li><a href="#ai-homework">AI finished the homework</a></li>
+            <li><a href="#engineering-notebook">Engineering notebook</a></li>
+            <li><a href="#chatgpt-ads">ChatGPT ads</a></li>
+            <li><a href="#chatgpt-word">ChatGPT in Word</a></li>
+            <li><a href="#open-password">Open password</a></li>
+            <li><a href="#tubitak-five-mistakes">Five TÜBİTAK mistakes</a></li>
+            <li><a href="#three-tools">Three free tools</a></li>
+          </ul>
+          <div class="link-row">
+            <a class="btn btn-outline" href="resources.html">Teacher resources</a>
+          </div>
+        </div>
+      </aside>
+
+    </div>
+  </section>
+
+  <section class="cta">
+    <div class="container cta-inner">
+      <div>
+        <h2>Let's write about a topic together</h2>
+        <p>If you have tried something in your classroom and want it published here, get in touch.</p>
+      </div>
+      <a class="btn btn-primary" href="contact.html">Get in touch</a>
+    </div>
+  </section>
+
+</main>
+
+<div class="search-overlay" id="search-overlay" aria-hidden="true" role="dialog" aria-modal="true" aria-label="Search the site">
+  <div class="search-panel">
+    <div class="search-row">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+        <circle cx="11" cy="11" r="7"></circle><path d="m20 20-3.6-3.6"></path>
+      </svg>
+      <label class="sr-only" for="search-input">Search the site</label>
+      <input id="search-input" type="search" placeholder="Search pages, projects, events…" autocomplete="off" spellcheck="false">
+      <button class="search-close" id="search-close" type="button" aria-label="Close search">Esc</button>
+    </div>
+    <ul class="search-results" id="search-results" role="listbox" aria-label="Search results">
+      <li class="search-empty">Type at least two letters.</li>
+    </ul>
+    <p class="search-hint"><kbd>/</kbd> to open · <kbd>↑</kbd><kbd>↓</kbd> to move · <kbd>Esc</kbd> to close</p>
+  </div>
+</div>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <p class="footer-brand">Ahmet Gedik</p>
+        <p>Computing teacher · Robotics and coding instructor</p>
+        <p>Özel Bilfen Kurtköy Middle School, Istanbul</p>
+      </div>
+      <div>
+        <p class="footer-title">Pages</p>
+        <a href="about.html">About</a>
+        <a href="projects.html">Projects</a>
+        <a href="achievements.html">Achievements</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="events.html">Events</a>
+        <a href="lessons.html">Lessons</a>
+        <a href="news.html">News</a>
+        <a href="blog.html">Blog</a>
+        <a href="resources.html">Resources</a>
+      </div>
+      <div>
+        <p class="footer-title">Contact</p>
+        <a href="mailto:ahmetgedik@bilfen.k12.tr">ahmetgedik@bilfen.k12.tr</a>
+        <a href="https://x.com/ahmet_gedik67" target="_blank" rel="noopener">X / Twitter</a>
+        <a href="https://www.instagram.com/ahmetgedik67/" target="_blank" rel="noopener">Instagram</a>
+        <a href="https://www.linkedin.com/in/gedikahmet" target="_blank" rel="noopener">LinkedIn</a>
+      </div>
+    </div>
+    <div class="footer-note">
+      <span>© <span id="year">2026</span> Ahmet Gedik</span>
+      <span>Computing · Robotics · AI</span>
+    </div>
+  </div>
+</footer>
+
+<script src="../assets/js/main.js"></script>
+</body>
+</html>

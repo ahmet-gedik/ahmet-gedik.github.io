@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Projects — SDS-GÖZCÜ, HAYATNET, Güneş Odak | Ahmet Gedik</title>
+<meta name="description" content="Student projects prepared for TÜBİTAK 2204-B: a driver attention system, a ceiling unit for people living alone, and a solar system producing electricity and drinking water.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/css/style.css">
+<link rel="alternate" hreflang="tr" href="../projelerimiz.html">
+<link rel="alternate" hreflang="en" href="projects.html">
+<script>
+  (function () {
+    try {
+      var t = localStorage.getItem('ag-tema');
+      if (t === 'dark' || (!t && window.matchMedia('(prefers-color-scheme: dark)').matches)) {
+        document.documentElement.setAttribute('data-theme', 'dark');
+      }
+    } catch (e) {}
+  })();
+</script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="index.html">
+      <span class="brand-name">Ahmet Gedik</span>
+      <span class="brand-sub">Computing · Robotics · AI</span>
+    </a>
+    <div class="header-tools">
+      <button class="icon-btn" id="search-open" type="button" aria-label="Search the site ( / )" title="Search the site ( / )">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+          <circle cx="11" cy="11" r="7"></circle><path d="m20 20-3.6-3.6"></path>
+        </svg>
+      </button>
+      <button class="icon-btn" id="theme-toggle" type="button" aria-pressed="false" aria-label="Switch to dark theme">
+        <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+          <circle cx="12" cy="12" r="4.5"></circle><path d="M12 2v2M12 20v2M2 12h2M20 12h2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M19.1 4.9l-1.4 1.4M6.3 17.7l-1.4 1.4"></path>
+        </svg>
+        <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5z"></path>
+        </svg>
+      </button>
+      <a class="lang-switch" href="../projelerimiz.html" hreflang="tr" lang="tr" aria-label="Türkçeye geç">TR</a>
+    </div>
+    <button class="nav-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="site-nav">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="nav" id="site-nav" aria-label="Main menu">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="projects.html">Projects</a>
+      <a href="achievements.html">Achievements</a>
+      <a href="gallery.html">Gallery</a>
+      <a href="events.html">Events</a>
+      <a href="lessons.html">Lessons</a>
+      <a href="news.html">News</a>
+      <a href="blog.html">Blog</a>
+      <a class="nav-cta" href="contact.html">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+  <section class="page-head">
+    <div class="container">
+      <p class="eyebrow">Projects</p>
+      <h1>Projects we have built with students</h1>
+      <p>Work born in the classroom and prepared for TÜBİTAK 2204-B, TEKNOFEST and national competitions.
+        In every project the hardware, the software and the presentation are the students' own work.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+
+      <article class="project" id="sds-gozcu">
+        <div>
+          <img src="../assets/img/p03-sdg-gozcu-prototipi.jpg" alt="SDS-GÖZCÜ driver attention prototype: 3D printed case, USB camera and alarm outputs">
+        </div>
+        <div>
+          <span class="badge">2026 · TÜBİTAK 2204-B · Regional winner</span>
+          <h2>SDS-GÖZCÜ — A Low-Cost Driver Attention System</h2>
+          <p class="meta">Students: Ömer Talha Uzunoğlu, Ahmet Selim Ateş · Mentor: Ahmet Gedik</p>
+          <p>Fatigue and distraction play a part in roughly one in five injury accidents, yet camera-based
+            attention systems are found almost only in new and expensive cars. Third-party solutions for
+            older vehicles are either imported and costly or single-sensor devices that beep at every
+            mirror check.</p>
+          <p>SDS-GÖZCÜ is a vehicle-independent attention monitor built on a Raspberry Pi 4 and a USB
+            camera. It tracks 68 facial landmarks, computes blink rate and head angle, and issues graded
+            sound and light alarms. Our original contribution is the <strong>tolerance window</strong>: when
+            the driver checks a mirror the face leaves the frame, so the system waits 60 frames before
+            counting inattention and resets the moment the driver returns.</p>
+          <ul>
+            <li>Prototype cost 2,800 TL (about $56) — 94.4% cheaper than an imported system.</li>
+            <li>In-car tests raised the alarm on a 15-frame eye closure and produced no false alarms on mirror checks.</li>
+            <li>The project took <strong>first place</strong> in the 20th TÜBİTAK 2204-B İstanbul Asia region and reached the Turkish finals.</li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="project" id="hayatnet">
+        <div>
+          <img src="../assets/img/p01-tubitak-bolge-sergisi.jpg" alt="HAYATNET stand with the model house at the TÜBİTAK regional exhibition">
+        </div>
+        <div>
+          <span class="badge">2026 · TÜBİTAK 2204-B</span>
+          <h2>HAYATNET — A Ceiling Unit That Turns a Home into a Care Home</h2>
+          <p class="meta">Students: Ahmet Kağan Uz, Aybars İnan · Mentor: Ahmet Gedik</p>
+          <p>Most older people want to age at home, but living alone turns ordinary household events — a
+            fall, a gas leak, a hob left on — into emergencies nobody sees. Wristbands only work while
+            worn and charged; cameras record everything and protect nobody's privacy.</p>
+          <p>HAYATNET screws into a light socket and combines three jobs: a 42-keypoint pose model
+            detects falls and inactivity <strong>on the device itself</strong> (only skeleton points leave
+            it, no image is stored); an Arduino reads gas, temperature-humidity, vibration and pulse
+            sensors, raises alarms and cuts power to the hob; and a voice interface with more than 40
+            screens offers video calls, interest groups and mentoring by young volunteers.</p>
+          <ul>
+            <li>Alarm and notification within 3 seconds for gas and heat events.</li>
+            <li>The pose model recognised 90% of simulated falls.</li>
+            <li>The prototype was 3D printed and demonstrated working at the exhibition.</li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="project" id="gunes-odak">
+        <div>
+          <img src="../assets/img/p07-gunes-odak-sema.jpg" alt="3D diagram of the Güneş Odak system: parabolic mirrors, boiler, turbine and storage tank">
+        </div>
+        <div>
+          <span class="badge">2024–2025 · TÜBİTAK 2204-B</span>
+          <h2>Güneş Odak — Electricity and Drinking Water from Sunlight</h2>
+          <p class="meta">Student: Ozan Kaygusuz · Mentor: Ahmet Gedik</p>
+          <p>Parabolic mirrors concentrate sunlight on a single point; the boiler there produces steam,
+            the turbine turns and generates electricity. The waste heat then drives a second line that
+            distils seawater into drinking water, so one rig answers two basic needs at once.</p>
+          <p>Mirrors that follow the sun with LDR sensors and servo motors keep the focal point steady
+            through the day. The project reached the TÜBİTAK 2204-B İstanbul Asia regional exhibition and
+            entered the Technology for Humanity competition (Social Innovation, application 2150064) and
+            the 2024 "Sen Yeter Ki Yap" programme.</p>
+          <ul>
+            <li>Solar tracking: LDR array with servo control.</li>
+            <li>Power generation: boiler–turbine line.</li>
+            <li>Water treatment: distillation with waste heat.</li>
+          </ul>
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+  <section class="section section--soft">
+    <div class="container">
+      <div class="section-head">
+        <p class="eyebrow">Other work</p>
+        <h2>Made in lessons and in the club</h2>
+      </div>
+      <div class="grid grid-3">
+        <article class="card reveal">
+          <img class="card-img" src="../assets/img/e26-arduino-devre.jpg" width="300" height="237" loading="lazy" alt="Arduino circuit with LEDs">
+          <h3>Smart Car Park</h3>
+          <p>A community-service project built with Arduino Uno, distance sensors and servo motors to ease traffic at the school gate.</p>
+        </article>
+        <article class="card reveal">
+          <img class="card-img" src="../assets/img/e20-cop-kovasi.jpg" width="1067" height="800" loading="lazy" alt="Students with their smart bins">
+          <h3>Smart Bin</h3>
+          <p>An Arduino Uno coded in mBlock: a distance sensor and a servo open the lid and close it again after three seconds.</p>
+        </article>
+        <article class="card reveal">
+          <h3>Cumhuriyet Yolu</h3>
+          <p>A thematic robot project coded with LEGO EV3.</p>
+        </article>
+        <article class="card reveal">
+          <img class="card-img" src="../assets/img/e24-sumo-masa.jpg" width="1067" height="800" loading="lazy" alt="Students working with mini sumo robots on a table">
+          <h3>Mini Sumo Simulation</h3>
+          <p>A simulation built to explain mini sumo robots, where students test strategies in a virtual arena.</p>
+        </article>
+        <article class="card reveal">
+          <img class="card-img" src="../assets/img/e27-kodlama-sinif.jpg" width="960" height="720" loading="lazy" alt="Students coding in the computer lab">
+          <h3>Bilfen Oyunumu Kodluyorum</h3>
+          <p>A "values" themed game coding competition for grades 4–7, with responsibility, honesty and fairness as the brief.</p>
+        </article>
+        <article class="card reveal">
+          <h3>Pixel Character Studio</h3>
+          <p>Character design with MakeCode Arcade; stickers and profile pictures produced from student art.</p>
+        </article>
+        <article class="card reveal">
+          <h3>23 April Digital Board</h3>
+          <p>An interactive 3D/AR board built with CoSpaces and Canva for the 23 April celebrations.</p>
+        </article>
+        <article class="card reveal">
+          <img class="card-img" src="../assets/img/e25-web-sayfasi.jpg" width="963" height="399" loading="lazy" alt="A student's personal website">
+          <h3>Our Web Pages</h3>
+          <p>Grade 7 students build and publish their own personal websites during the web design unit.</p>
+        </article>
+        <article class="card reveal">
+          <h3>Mobile App Workshop</h3>
+          <p>Working Android apps with MIT App Inventor: exam score calculator, traffic lights game and puzzle.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="cta">
+    <div class="container cta-inner">
+      <div>
+        <h2>Want the detail behind a project?</h2>
+        <p>I can share reports, presentations and technical documentation.</p>
+      </div>
+      <a class="btn btn-primary" href="contact.html">Get in touch</a>
+    </div>
+  </section>
+
+</main>
+
+<div class="search-overlay" id="search-overlay" aria-hidden="true" role="dialog" aria-modal="true" aria-label="Search the site">
+  <div class="search-panel">
+    <div class="search-row">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+        <circle cx="11" cy="11" r="7"></circle><path d="m20 20-3.6-3.6"></path>
+      </svg>
+      <label class="sr-only" for="search-input">Search the site</label>
+      <input id="search-input" type="search" placeholder="Search pages, projects, events…" autocomplete="off" spellcheck="false">
+      <button class="search-close" id="search-close" type="button" aria-label="Close search">Esc</button>
+    </div>
+    <ul class="search-results" id="search-results" role="listbox" aria-label="Search results">
+      <li class="search-empty">Type at least two letters.</li>
+    </ul>
+    <p class="search-hint"><kbd>/</kbd> to open · <kbd>↑</kbd><kbd>↓</kbd> to move · <kbd>Esc</kbd> to close</p>
+  </div>
+</div>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <p class="footer-brand">Ahmet Gedik</p>
+        <p>Computing teacher · Robotics and coding instructor</p>
+        <p>Özel Bilfen Kurtköy Middle School, Istanbul</p>
+      </div>
+      <div>
+        <p class="footer-title">Pages</p>
+        <a href="about.html">About</a>
+        <a href="projects.html">Projects</a>
+        <a href="achievements.html">Achievements</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="events.html">Events</a>
+        <a href="lessons.html">Lessons</a>
+        <a href="news.html">News</a>
+        <a href="blog.html">Blog</a>
+        <a href="resources.html">Resources</a>
+      </div>
+      <div>
+        <p class="footer-title">Contact</p>
+        <a href="mailto:ahmetgedik@bilfen.k12.tr">ahmetgedik@bilfen.k12.tr</a>
+        <a href="https://x.com/ahmet_gedik67" target="_blank" rel="noopener">X / Twitter</a>
+        <a href="https://www.instagram.com/ahmetgedik67/" target="_blank" rel="noopener">Instagram</a>
+        <a href="https://www.linkedin.com/in/gedikahmet" target="_blank" rel="noopener">LinkedIn</a>
+      </div>
+    </div>
+    <div class="footer-note">
+      <span>© <span id="year">2026</span> Ahmet Gedik</span>
+      <span>Computing · Robotics · AI</span>
+    </div>
+  </div>
+</footer>
+
+<script src="../assets/js/main.js"></script>
+</body>
+</html>

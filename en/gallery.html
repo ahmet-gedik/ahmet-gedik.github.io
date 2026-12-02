@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gallery — Ahmet Gedik</title>
+<meta name="description" content="Photos from the TÜBİTAK regional exhibition and award ceremony, SDS-GÖZCÜ, HAYATNET, Güneş Odak, VEX IQ and Hackidhon.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/css/style.css">
+<link rel="alternate" hreflang="tr" href="../galeri.html">
+<link rel="alternate" hreflang="en" href="gallery.html">
+<script>
+  (function () {
+    try {
+      var t = localStorage.getItem('ag-tema');
+      if (t === 'dark' || (!t && window.matchMedia('(prefers-color-scheme: dark)').matches)) {
+        document.documentElement.setAttribute('data-theme', 'dark');
+      }
+    } catch (e) {}
+  })();
+</script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="index.html">
+      <span class="brand-name">Ahmet Gedik</span>
+      <span class="brand-sub">Computing · Robotics · AI</span>
+    </a>
+    <div class="header-tools">
+      <button class="icon-btn" id="search-open" type="button" aria-label="Search the site ( / )" title="Search the site ( / )">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+          <circle cx="11" cy="11" r="7"></circle><path d="m20 20-3.6-3.6"></path>
+        </svg>
+      </button>
+      <button class="icon-btn" id="theme-toggle" type="button" aria-pressed="false" aria-label="Switch to dark theme">
+        <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+          <circle cx="12" cy="12" r="4.5"></circle><path d="M12 2v2M12 20v2M2 12h2M20 12h2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M19.1 4.9l-1.4 1.4M6.3 17.7l-1.4 1.4"></path>
+        </svg>
+        <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5z"></path>
+        </svg>
+      </button>
+      <a class="lang-switch" href="../galeri.html" hreflang="tr" lang="tr" aria-label="Türkçeye geç">TR</a>
+    </div>
+    <button class="nav-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="site-nav">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="nav" id="site-nav" aria-label="Main menu">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="projects.html">Projects</a>
+      <a href="achievements.html">Achievements</a>
+      <a href="gallery.html">Gallery</a>
+      <a href="events.html">Events</a>
+      <a href="lessons.html">Lessons</a>
+      <a href="news.html">News</a>
+      <a href="blog.html">Blog</a>
+      <a class="nav-cta" href="contact.html">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+  <section class="page-head">
+    <div class="container">
+      <p class="eyebrow">Gallery</p>
+      <h1>From projects and events</h1>
+      <p>Photos of the work we carried out with students, the TÜBİTAK regional exhibition and award
+        ceremony above all.</p>
+      <p class="small">For the trips, seminars and competitions of 2013–2019, see the
+        <a href="events.html">31-photo archive on the events page</a>.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+
+      <div class="chips" role="group" aria-label="Gallery filter">
+        <button class="chip is-active" data-filter="all">All <span>17</span></button>
+        <button class="chip" data-filter="tubitak">TÜBİTAK <span>9</span></button>
+        <button class="chip" data-filter="projeler">Projects <span>8</span></button>
+        <button class="chip" data-filter="etkinlik">Events <span>3</span></button>
+      </div>
+
+      <div class="gallery-grid" id="gallery-grid">
+
+        <figure class="g-item" data-cat="tubitak">
+          <a href="../assets/img/g01-tubitak-odul-grup.jpg" class="g-link">
+            <img src="../assets/img/g01-tubitak-odul-grup.jpg" width="1600" height="710" loading="lazy"
+                 alt="Students and teachers with certificates at the 20th TÜBİTAK research projects award ceremony">
+          </a>
+          <figcaption><strong>Award ceremony — group photo</strong><span>20th TÜBİTAK 2204-B İstanbul Asia region, 2 April 2026</span></figcaption>
+        </figure>
+
+        <figure class="g-item g-tall" data-cat="tubitak">
+          <a href="../assets/img/g02-tubitak-odul-danisman.jpg" class="g-link">
+            <img src="../assets/img/g02-tubitak-odul-danisman.jpg" width="709" height="1600" loading="lazy"
+                 alt="Teacher Ahmet Gedik on stage with two students at the award ceremony">
+          </a>
+          <figcaption><strong>On stage with my students</strong><span>TÜBİTAK regional awards, 2026</span></figcaption>
+        </figure>
+
+        <figure class="g-item" data-cat="tubitak">
+          <a href="../assets/img/g03-tubitak-odul-aile.jpg" class="g-link">
+            <img src="../assets/img/g03-tubitak-odul-aile.jpg" width="1600" height="710" loading="lazy"
+                 alt="Students, families and teachers together at the award ceremony">
+          </a>
+          <figcaption><strong>Families at the ceremony</strong><span>Parents joined the ceremony, 2 April 2026</span></figcaption>
+        </figure>
+
+        <figure class="g-item g-tall" data-cat="tubitak">
+          <a href="../assets/img/g04-tubitak-odul-sahne.jpg" class="g-link">
+            <img src="../assets/img/g04-tubitak-odul-sahne.jpg" width="1200" height="1600" loading="lazy"
+                 alt="Stage of the TÜBİTAK award ceremony">
+          </a>
+          <figcaption><strong>The ceremony stage</strong><span>İstanbul Asia region, 2026</span></figcaption>
+        </figure>
+
+        <figure class="g-item g-tall" data-cat="tubitak">
+          <a href="../assets/img/g05-tubitak-sergi-salonu.jpg" class="g-link">
+            <img src="../assets/img/g05-tubitak-sergi-salonu.jpg" width="899" height="1599" loading="lazy"
+                 alt="TÜBİTAK regional exhibition hall with project stands">
+          </a>
+          <figcaption><strong>Exhibition hall</strong><span>Project stands, İstanbul Asia region</span></figcaption>
+        </figure>
+
+        <figure class="g-item" data-cat="tubitak projeler">
+          <a href="../assets/img/p01-tubitak-bolge-sergisi.jpg" class="g-link">
+            <img src="../assets/img/p01-tubitak-bolge-sergisi.jpg" width="1200" height="1600" loading="lazy"
+                 alt="HAYATNET stand with model house, poster and students">
+          </a>
+          <figcaption><strong>HAYATNET stand</strong><span>Exhibition day, explaining to visitors</span></figcaption>
+        </figure>
+
+        <figure class="g-item g-tall" data-cat="tubitak projeler">
+          <a href="../assets/img/g06-hayatnet-stand.jpg" class="g-link">
+            <img src="../assets/img/g06-hayatnet-stand.jpg" width="900" height="1600" loading="lazy"
+                 alt="Teacher and two students at the HAYATNET stand with model house and ceiling unit">
+          </a>
+          <figcaption><strong>HAYATNET — team and model</strong><span>Ahmet Kağan Uz, Aybars İnan · TÜBİTAK 2204-B</span></figcaption>
+        </figure>
+
+        <figure class="g-item g-tall" data-cat="tubitak projeler">
+          <a href="../assets/img/g07-sdg-gozcu-stand.jpg" class="g-link">
+            <img src="../assets/img/g07-sdg-gozcu-stand.jpg" width="720" height="1600" loading="lazy"
+                 alt="Students with the monitor and prototype at the SDS-GÖZCÜ stand">
+          </a>
+          <figcaption><strong>SDS-GÖZCÜ stand</strong><span>Ömer Talha Uzunoğlu, Ahmet Selim Ateş</span></figcaption>
+        </figure>
+
+        <figure class="g-item" data-cat="tubitak">
+          <a href="../assets/img/p02-tubitak-odul-toreni.jpg" class="g-link">
+            <img src="../assets/img/p02-tubitak-odul-toreni.jpg" width="1200" height="1600" loading="lazy"
+                 alt="Students in front of the stage at the TÜBİTAK regional award ceremony">
+          </a>
+          <figcaption><strong>Regional award ceremony</strong><span>2 April 2026</span></figcaption>
+        </figure>
+
+        <figure class="g-item" data-cat="projeler">
+          <a href="../assets/img/g08-hayatnet-gelistirme.jpg" class="g-link">
+            <img src="../assets/img/g08-hayatnet-gelistirme.jpg" width="1203" height="459" loading="lazy"
+                 alt="Development stages of the HAYATNET prototype: unit, circuit and model">
+          </a>
+          <figcaption><strong>HAYATNET — development</strong><span>Prototype, circuit and model stages</span></figcaption>
+        </figure>
+
+        <figure class="g-item" data-cat="projeler">
+          <a href="../assets/img/p03-sdg-gozcu-prototipi.jpg" class="g-link">
+            <img src="../assets/img/p03-sdg-gozcu-prototipi.jpg" width="1200" height="1600" loading="lazy"
+                 alt="SDS-GÖZCÜ driver attention prototype with 3D printed case and USB camera">
+          </a>
+          <figcaption><strong>SDS-GÖZCÜ prototype</strong><span>3D printed case, camera and alarm outputs</span></figcaption>
+        </figure>
+
+        <figure class="g-item" data-cat="projeler">
+          <a href="../assets/img/p08-gunes-odak-prototip.jpg" class="g-link">
+            <img src="../assets/img/p08-gunes-odak-prototip.jpg" width="744" height="335" loading="lazy"
+                 alt="Güneş Odak prototype: parabolic mirrors tracking the sun with servo motors">
+          </a>
+          <figcaption><strong>Güneş Odak prototype</strong><span>Solar tracking with servo motors</span></figcaption>
+        </figure>
+
+        <figure class="g-item" data-cat="projeler">
+          <a href="../assets/img/p07-gunes-odak-sema.jpg" class="g-link">
+            <img src="../assets/img/p07-gunes-odak-sema.jpg" width="1200" height="900" loading="lazy"
+                 alt="System diagram of Güneş Odak: mirrors, boiler, turbine and storage">
+          </a>
+          <figcaption><strong>Güneş Odak — system diagram</strong><span>Boiler, turbine and distillation line</span></figcaption>
+        </figure>
+
+        <figure class="g-item" data-cat="projeler">
+          <a href="../assets/img/g09-ahs-market.jpg" class="g-link">
+            <img src="../assets/img/g09-ahs-market.jpg" width="1509" height="846" loading="lazy"
+                 alt="AHS time-managed queue system: supermarket visual and phone application">
+          </a>
+          <figcaption><strong>AHS — queue system</strong><span>Justice and Speed Balance, 2026–2027 project</span></figcaption>
+        </figure>
+
+        <figure class="g-item" data-cat="etkinlik">
+          <a href="../assets/img/p05-vex-iq-innovate-award.jpg" class="g-link">
+            <img src="../assets/img/p05-vex-iq-innovate-award.jpg" width="1200" height="900" loading="lazy"
+                 alt="BilBots team and teacher with the VEX IQ Challenge Innovate Award trophy">
+          </a>
+          <figcaption><strong>VEX IQ — Innovate Award</strong><span>BilBots 67042A · Darıca tournament</span></figcaption>
+        </figure>
+
+        <figure class="g-item" data-cat="etkinlik">
+          <a href="../assets/img/p06-hackidhon-birincilik.jpg" class="g-link">
+            <img src="../assets/img/p06-hackidhon-birincilik.jpg" width="1200" height="900" loading="lazy"
+                 alt="Team with the 10th Hackidhon first place trophy and prize cheque">
+          </a>
+          <figcaption><strong>Hackidhon 2023 — first place</strong><span>First place trophy and 12,000 TL prize</span></figcaption>
+        </figure>
+
+        <figure class="g-item" data-cat="etkinlik">
+          <a href="../assets/img/p04-ogrenci-ekibi-etkinlik.jpg" class="g-link">
+            <img src="../assets/img/p04-ogrenci-ekibi-etkinlik.jpg" width="1200" height="900" loading="lazy"
+                 alt="Ahmet Gedik and his students together on an event trip">
+          </a>
+          <figcaption><strong>With my students</strong><span>Event trip</span></figcaption>
+        </figure>
+
+      </div>
+    </div>
+  </section>
+
+  <section class="cta">
+    <div class="container cta-inner">
+      <div>
+        <h2>Images can be used with permission</h2>
+        <p>Press, schools and presentation decks can request high-resolution copies.</p>
+      </div>
+      <a class="btn btn-primary" href="contact.html">Get in touch</a>
+    </div>
+  </section>
+
+</main>
+
+<div class="lightbox" id="lightbox" aria-hidden="true" role="dialog" aria-modal="true" aria-label="Photo viewer">
+  <button class="lb-close" id="lb-close" aria-label="Close">&times;</button>
+  <button class="lb-nav lb-prev" id="lb-prev" aria-label="Previous photo">&#8249;</button>
+  <figure class="lb-figure">
+    <img id="lb-img" src="" alt="">
+    <figcaption id="lb-cap"></figcaption>
+  </figure>
+  <button class="lb-nav lb-next" id="lb-next" aria-label="Next photo">&#8250;</button>
+</div>
+
+<div class="search-overlay" id="search-overlay" aria-hidden="true" role="dialog" aria-modal="true" aria-label="Search the site">
+  <div class="search-panel">
+    <div class="search-row">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+        <circle cx="11" cy="11" r="7"></circle><path d="m20 20-3.6-3.6"></path>
+      </svg>
+      <label class="sr-only" for="search-input">Search the site</label>
+      <input id="search-input" type="search" placeholder="Search pages, projects, events…" autocomplete="off" spellcheck="false">
+      <button class="search-close" id="search-close" type="button" aria-label="Close search">Esc</button>
+    </div>
+    <ul class="search-results" id="search-results" role="listbox" aria-label="Search results">
+      <li class="search-empty">Type at least two letters.</li>
+    </ul>
+    <p class="search-hint"><kbd>/</kbd> to open · <kbd>↑</kbd><kbd>↓</kbd> to move · <kbd>Esc</kbd> to close</p>
+  </div>
+</div>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <p class="footer-brand">Ahmet Gedik</p>
+        <p>Computing teacher · Robotics and coding instructor</p>
+        <p>Özel Bilfen Kurtköy Middle School, Istanbul</p>
+      </div>
+      <div>
+        <p class="footer-title">Pages</p>
+        <a href="about.html">About</a>
+        <a href="projects.html">Projects</a>
+        <a href="achievements.html">Achievements</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="events.html">Events</a>
+        <a href="lessons.html">Lessons</a>
+        <a href="news.html">News</a>
+        <a href="blog.html">Blog</a>
+        <a href="resources.html">Resources</a>
+      </div>
+      <div>
+        <p class="footer-title">Contact</p>
+        <a href="mailto:ahmetgedik@bilfen.k12.tr">ahmetgedik@bilfen.k12.tr</a>
+        <a href="https://x.com/ahmet_gedik67" target="_blank" rel="noopener">X / Twitter</a>
+        <a href="https://www.instagram.com/ahmetgedik67/" target="_blank" rel="noopener">Instagram</a>
+        <a href="https://www.linkedin.com/in/gedikahmet" target="_blank" rel="noopener">LinkedIn</a>
+      </div>
+    </div>
+    <div class="footer-note">
+      <span>© <span id="year">2026</span> Ahmet Gedik</span>
+      <span>Computing · Robotics · AI</span>
+    </div>
+  </div>
+</footer>
+
+<script src="../assets/js/main.js"></script>
+</body>
+</html>

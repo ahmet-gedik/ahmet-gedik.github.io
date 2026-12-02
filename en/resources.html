@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Resources for teachers — rubrics, notebook, tools | Ahmet Gedik</title>
+<meta name="description" content="Ready-to-use templates for computing teachers: project rubric, engineering notebook page, peer assessment sheet, browser-based tool list, AI classroom rules and a competition calendar.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/css/style.css">
+<link rel="alternate" hreflang="tr" href="../ogretmenler.html">
+<link rel="alternate" hreflang="en" href="resources.html">
+<script>
+  (function () {
+    try {
+      var t = localStorage.getItem('ag-tema');
+      if (t === 'dark' || (!t && window.matchMedia('(prefers-color-scheme: dark)').matches)) {
+        document.documentElement.setAttribute('data-theme', 'dark');
+      }
+    } catch (e) {}
+  })();
+</script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="index.html">
+      <span class="brand-name">Ahmet Gedik</span>
+      <span class="brand-sub">Computing · Robotics · AI</span>
+    </a>
+    <div class="header-tools">
+      <button class="icon-btn" id="search-open" type="button" aria-label="Search the site ( / )" title="Search the site ( / )">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+          <circle cx="11" cy="11" r="7"></circle><path d="m20 20-3.6-3.6"></path>
+        </svg>
+      </button>
+      <button class="icon-btn" id="theme-toggle" type="button" aria-pressed="false" aria-label="Switch to dark theme">
+        <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+          <circle cx="12" cy="12" r="4.5"></circle><path d="M12 2v2M12 20v2M2 12h2M20 12h2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M19.1 4.9l-1.4 1.4M6.3 17.7l-1.4 1.4"></path>
+        </svg>
+        <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5z"></path>
+        </svg>
+      </button>
+      <a class="lang-switch" href="../ogretmenler.html" hreflang="tr" lang="tr" aria-label="Türkçeye geç">TR</a>
+    </div>
+    <button class="nav-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="site-nav">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="nav" id="site-nav" aria-label="Main menu">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="projects.html">Projects</a>
+      <a href="achievements.html">Achievements</a>
+      <a href="gallery.html">Gallery</a>
+      <a href="events.html">Events</a>
+      <a href="lessons.html">Lessons</a>
+      <a href="news.html">News</a>
+      <a href="blog.html">Blog</a>
+      <a class="nav-cta" href="contact.html">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+  <section class="page-head">
+    <div class="container">
+      <p class="eyebrow">For teachers</p>
+      <h1>Templates you can use tomorrow</h1>
+      <p>Everything here fits on one page. Print it, hand it out, change what does not work for your class.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="section-head">
+        <p class="eyebrow">Use right away</p>
+        <h2>Three templates</h2>
+        <p>Short enough to fit on a single page; print and hand out in class.</p>
+      </div>
+
+      <div class="grid grid-3">
+
+        <article class="card reveal" id="rubric">
+          <h3>Project assessment rubric</h3>
+          <p>Four criteria, three levels. It asks "how well can you defend it" rather than "did you do it".</p>
+          <table class="mini-table">
+            <thead><tr><th>Criterion</th><th>Weight</th></tr></thead>
+            <tbody>
+              <tr><td>Problem and rationale</td><td>20%</td></tr>
+              <tr><td>Working product</td><td>30%</td></tr>
+              <tr><td>Process record (notebook)</td><td>25%</td></tr>
+              <tr><td>Presentation and defence</td><td>25%</td></tr>
+            </tbody>
+          </table>
+          <p class="small">Each criterion is scored 1–3: 1 starting, 2 developing, 3 competent.
+            In the defence stage, the answer to "why did you do it this way" decides half the mark.</p>
+        </article>
+
+        <article class="card reveal" id="notebook">
+          <h3>Engineering notebook page</h3>
+          <p>Four lines filled in at the end of each lesson. The notebook is the first document a jury reads.</p>
+          <table class="mini-table">
+            <tbody>
+              <tr><td><strong>Date / goal</strong></td><td>Which question are we solving today?</td></tr>
+              <tr><td><strong>Attempted</strong></td><td>What did we do, with what material, what code?</td></tr>
+              <tr><td><strong>Result</strong></td><td>What happened? What number did we measure?</td></tr>
+              <tr><td><strong>Decision</strong></td><td>Continue or change — why?</td></tr>
+            </tbody>
+          </table>
+          <p class="small">Rule: the page is never filled in retrospectively. A ten-minute check each week
+            works better than three hours before the competition.</p>
+        </article>
+
+        <article class="card reveal" id="peer">
+          <h3>Peer assessment sheet</h3>
+          <p>Three questions are enough to keep an audience from being passive during exhibitions.</p>
+          <ul class="tight">
+            <li>What is most useful about this project? (one sentence)</li>
+            <li>If it were yours, what one thing would you change?</li>
+            <li>Was there anything you did not understand?</li>
+          </ul>
+          <p class="small">Every student visits three stands and fills in three sheets. The presenting team
+            collects them at the end of the lesson and defends one change the following week.</p>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--soft">
+    <div class="container">
+      <div class="section-head">
+        <p class="eyebrow">Toolkit</p>
+        <h2>Tools that run in the browser, no installation</h2>
+        <p>If school computers are limited, this list carries a whole term.</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card reveal"><h3>Scratch</h3><p>Block-based programming. Students publish on their own profile; the best entry point for grades 5–7.</p></article>
+        <article class="card reveal"><h3>Code.org / Hour of Code</h3><p>One-lesson coding activities; works with every class during coding week.</p></article>
+        <article class="card reveal"><h3>MakeCode Arcade</h3><p>Pixel game development. Joins design and coding in one product.</p></article>
+        <article class="card reveal"><h3>Tinkercad</h3><p>3D design and circuit simulation. Run Arduino on screen without buying components.</p></article>
+        <article class="card reveal"><h3>MIT App Inventor</h3><p>Android apps; fast results for score calculators, games and practical tools.</p></article>
+        <article class="card reveal"><h3>CoSpaces Edu</h3><p>3D and augmented reality scenes; impressive for exhibition boards.</p></article>
+        <article class="card reveal"><h3>Padlet / Kahoot</h3><p>Collaborative boards and in-class assessment. The fastest way to gamify revision.</p></article>
+        <article class="card reveal"><h3>Canva</h3><p>Posters, certificates and exhibition boards; students visualise their own work.</p></article>
+        <article class="card reveal"><h3>Arduino IDE / mBlock</h3><p>Physical projects: sensors, motors, LEDs. The smart bin and car park come out of this unit.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container two-col">
+      <div class="prose">
+        <h2 id="ai-rules">Classroom rules for artificial intelligence</h2>
+        <p>Telling students not to use it does not work, because they do use it. I put these five rules on the board:</p>
+        <ol>
+          <li><strong>Declare:</strong> if you used AI, say at which step you used it.</li>
+          <li><strong>Defend:</strong> you must be able to stand behind every sentence you submit.</li>
+          <li><strong>Cite:</strong> if you quote directly, give the source.</li>
+          <li><strong>No personal data:</strong> never upload your own or a friend's photo, address or phone number.</li>
+          <li><strong>You decide:</strong> when the code fails, ask yourself first, not the model.</li>
+        </ol>
+        <p>I tied these rules to the rubric: a student who follows them earns "process record" marks
+          instead of a penalty.</p>
+
+        <h2 id="calendar">Competition calendar guide</h2>
+        <table class="mini-table">
+          <thead><tr><th>Competition</th><th>Who</th><th>Preparation note</th></tr></thead>
+          <tbody>
+            <tr><td>TÜBİTAK 2204-B</td><td>Middle school</td><td>Report + consent form; regional exhibition after pre-assessment</td></tr>
+            <tr><td>TEKNOFEST</td><td>Primary–high school</td><td>Team introduction and project report; dates change yearly</td></tr>
+            <tr><td>VEX IQ</td><td>Middle school</td><td>Engineering notebook and team presentation are half the score</td></tr>
+            <tr><td>Hackidhon</td><td>Middle school</td><td>One-day production marathon; assign team roles in advance</td></tr>
+            <tr><td>In-school tournaments</td><td>All grades</td><td>Vincibot maze / line following; combined with the term exhibition</td></tr>
+          </tbody>
+        </table>
+        <p>Always confirm dates from the official announcement; this table only shows the order of preparation.</p>
+      </div>
+
+      <aside>
+        <div class="aside-card">
+          <h3 class="mt-0">Consulting</h3>
+          <p class="small">If you want to start a robotics club, prepare a project team or make your
+            curriculum project-based, write to me.</p>
+          <div class="link-row">
+            <a class="btn btn-dark" href="contact.html">Contact</a>
+            <a class="btn btn-outline" href="blog.html">Blog</a>
+          </div>
+        </div>
+        <div class="aside-card" style="margin-top:18px">
+          <h3 class="mt-0">Examples</h3>
+          <p class="small">To see how these templates work in class:</p>
+          <ul class="toc">
+            <li><a href="projects.html">Projects</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+            <li><a href="achievements.html">Achievements</a></li>
+          </ul>
+        </div>
+      </aside>
+    </div>
+  </section>
+
+  <section class="cta">
+    <div class="container cta-inner">
+      <div>
+        <h2>Let's run a workshop at your school</h2>
+        <p>Teacher training, robotics workshops and project mentoring.</p>
+      </div>
+      <a class="btn btn-primary" href="contact.html">Get in touch</a>
+    </div>
+  </section>
+
+</main>
+
+<div class="search-overlay" id="search-overlay" aria-hidden="true" role="dialog" aria-modal="true" aria-label="Search the site">
+  <div class="search-panel">
+    <div class="search-row">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+        <circle cx="11" cy="11" r="7"></circle><path d="m20 20-3.6-3.6"></path>
+      </svg>
+      <label class="sr-only" for="search-input">Search the site</label>
+      <input id="search-input" type="search" placeholder="Search pages, projects, events…" autocomplete="off" spellcheck="false">
+      <button class="search-close" id="search-close" type="button" aria-label="Close search">Esc</button>
+    </div>
+    <ul class="search-results" id="search-results" role="listbox" aria-label="Search results">
+      <li class="search-empty">Type at least two letters.</li>
+    </ul>
+    <p class="search-hint"><kbd>/</kbd> to open · <kbd>↑</kbd><kbd>↓</kbd> to move · <kbd>Esc</kbd> to close</p>
+  </div>
+</div>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <p class="footer-brand">Ahmet Gedik</p>
+        <p>Computing teacher · Robotics and coding instructor</p>
+        <p>Özel Bilfen Kurtköy Middle School, Istanbul</p>
+      </div>
+      <div>
+        <p class="footer-title">Pages</p>
+        <a href="about.html">About</a>
+        <a href="projects.html">Projects</a>
+        <a href="achievements.html">Achievements</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="events.html">Events</a>
+        <a href="lessons.html">Lessons</a>
+        <a href="news.html">News</a>
+        <a href="blog.html">Blog</a>
+        <a href="resources.html">Resources</a>
+      </div>
+      <div>
+        <p class="footer-title">Contact</p>
+        <a href="mailto:ahmetgedik@bilfen.k12.tr">ahmetgedik@bilfen.k12.tr</a>
+        <a href="https://x.com/ahmet_gedik67" target="_blank" rel="noopener">X / Twitter</a>
+        <a href="https://www.instagram.com/ahmetgedik67/" target="_blank" rel="noopener">Instagram</a>
+        <a href="https://www.linkedin.com/in/gedikahmet" target="_blank" rel="noopener">LinkedIn</a>
+      </div>
+    </div>
+    <div class="footer-note">
+      <span>© <span id="year">2026</span> Ahmet Gedik</span>
+      <span>Computing · Robotics · AI</span>
+    </div>
+  </div>
+</footer>
+
+<script src="../assets/js/main.js"></script>
+</body>
+</html>

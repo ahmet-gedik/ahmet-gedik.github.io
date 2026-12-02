@@ -9,6 +9,18 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/css/style.css">
+<script>
+  (function () {
+    try {
+      var t = localStorage.getItem('ag-tema');
+      if (t === 'dark' || (!t && window.matchMedia('(prefers-color-scheme: dark)').matches)) {
+        document.documentElement.setAttribute('data-theme', 'dark');
+      }
+    } catch (e) {}
+  })();
+</script>
+<link rel="alternate" hreflang="tr" href="etkinlikler.html">
+<link rel="alternate" hreflang="en" href="en/events.html">
 </head>
 <body>
 
@@ -18,6 +30,22 @@
       <span class="brand-name">Ahmet Gedik</span>
       <span class="brand-sub">Bilişim · Robotik · Yapay Zekâ</span>
     </a>
+    <div class="header-tools">
+      <button class="icon-btn" id="search-open" type="button" aria-label="Sitede ara ( / )" title="Sitede ara ( / )">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+          <circle cx="11" cy="11" r="7"></circle><path d="m20 20-3.6-3.6"></path>
+        </svg>
+      </button>
+      <button class="icon-btn" id="theme-toggle" type="button" aria-pressed="false" aria-label="Koyu temaya geç">
+        <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+          <circle cx="12" cy="12" r="4.5"></circle><path d="M12 2v2M12 20v2M2 12h2M20 12h2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M19.1 4.9l-1.4 1.4M6.3 17.7l-1.4 1.4"></path>
+        </svg>
+        <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5z"></path>
+        </svg>
+      </button>
+      <a class="lang-switch" href="en/events.html" hreflang="en" lang="en" aria-label="Switch to English">EN</a>
+    </div>
     <button class="nav-toggle" aria-label="Menüyü aç" aria-expanded="false" aria-controls="site-nav">
       <span></span><span></span><span></span>
     </button>
@@ -31,7 +59,6 @@
       <a href="dersler.html">Dersler</a>
       <a href="haberler.html">Haberler</a>
       <a href="blog.html">Blog</a>
-      <a href="ogretmenler.html">Kaynaklar</a>
       <a class="nav-cta" href="iletisim.html">İletişim</a>
     </nav>
   </div>
@@ -398,8 +425,7 @@
         <a href="dersler.html">Dersler</a>
         <a href="haberler.html">Haberler</a>
         <a href="blog.html">Blog</a>
-        <a href="ogretmenler.html">Kaynaklar</a>
-      </div>
+        </div>
       <div>
         <p class="footer-title">Bağlantı</p>
         <a href="mailto:ahmetgedik@bilfen.k12.tr">ahmetgedik@bilfen.k12.tr</a>
@@ -414,6 +440,23 @@
     </div>
   </div>
 </footer>
+
+<div class="search-overlay" id="search-overlay" aria-hidden="true" role="dialog" aria-modal="true" aria-label="Sitede ara">
+  <div class="search-panel">
+    <div class="search-row">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+        <circle cx="11" cy="11" r="7"></circle><path d="m20 20-3.6-3.6"></path>
+      </svg>
+      <label class="sr-only" for="search-input">Sitede ara</label>
+      <input id="search-input" type="search" placeholder="Sayfa, proje, etkinlik, yazı ara…" autocomplete="off" spellcheck="false">
+      <button class="search-close" id="search-close" type="button" aria-label="Aramayı kapat">Esc</button>
+    </div>
+    <ul class="search-results" id="search-results" role="listbox" aria-label="Arama sonuçları">
+      <li class="search-empty">Aramak için en az iki harf yaz.</li>
+    </ul>
+    <p class="search-hint"><kbd>/</kbd> ile aç · <kbd>↑</kbd><kbd>↓</kbd> gez · <kbd>Esc</kbd> kapat</p>
+  </div>
+</div>
 
 <script src="assets/js/main.js"></script>
 </body>
