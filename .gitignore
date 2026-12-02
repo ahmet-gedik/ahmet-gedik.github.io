@@ -1,0 +1,10 @@
+# İşletim sistemi dosyaları
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# Düzenleyici / geçici dosyalar
+*.log
+*~
+.idea/
+.vscode/
