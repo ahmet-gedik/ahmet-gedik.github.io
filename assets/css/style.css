@@ -889,3 +889,14 @@ img.portre { object-position: center 20%; }
 /* aynı satırdaki kartlar ve galeri kareleri eşit yükseklikte dursun */
 .project-card img { height: 280px; }
 .gallery img { height: 300px; }
+
+/* ---------- ana sayfa hero: dikey portre fotoğrafı ---------- */
+.hero-figure img.dikey {
+  height: auto;
+  aspect-ratio: 4 / 5;
+  max-height: 560px;
+  object-position: center 30%;
+}
+@media (max-width: 900px) {
+  .hero-figure img.dikey { max-height: 460px; object-position: center 26%; }
+}
