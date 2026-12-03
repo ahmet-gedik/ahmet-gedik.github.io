@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://ahmet-gedik-bilisim-ve-robotik-0ib93g.freebuff.site/sitemap.xml
+Sitemap: https://ahmet-gedik.github.io/sitemap.xml
