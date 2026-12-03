@@ -858,3 +858,30 @@ kbd {
 [data-theme="dark"] a.btn-outline { background: transparent; color: #cfe0ec; }
 [data-theme="dark"] .footer-grid a { color: #c2d4e0; }
 [data-theme="dark"] .footer-grid a:hover { color: var(--teal); }
+
+/* ---------- fotoğraf kırpma: yüzler kadrajda kalsın ---------- */
+.card-img,
+.project-card img,
+.news-card img,
+.gallery img,
+.article img { object-position: center 30%; }
+
+img.portre { object-position: center 20%; }
+
+.project img {
+  height: auto;
+  aspect-ratio: 4 / 3;
+  max-height: 520px;
+  object-position: center 32%;
+}
+.project img.portre {
+  aspect-ratio: 4 / 5;
+  max-height: 560px;
+  object-position: center 20%;
+}
+
+/* dikey fotoğraflar için daha yüksek kutu: yüzler tam kadrajda kalsın */
+.gallery img.portre { height: 300px; }
+.news-card img.portre { height: 240px; }
+.project-card img.portre { height: 280px; }
+.article img.portre { max-height: 560px; object-position: center 20%; }
