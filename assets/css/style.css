@@ -885,3 +885,7 @@ img.portre { object-position: center 20%; }
 .news-card img.portre { height: 240px; }
 .project-card img.portre { height: 280px; }
 .article img.portre { max-height: 560px; object-position: center 20%; }
+
+/* aynı satırdaki kartlar ve galeri kareleri eşit yükseklikte dursun */
+.project-card img { height: 280px; }
+.gallery img { height: 300px; }
